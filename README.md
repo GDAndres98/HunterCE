@@ -20,7 +20,7 @@ disc's maps.
 
 | Piece | What it does |
 | --- | --- |
-| **Hunter Importer** (its own repository, private for now) | Reads an MCC install and writes a `maps` folder of Xbox maps. It checks each map against the disc's: a map that matches goes to `maps`; a map that cannot match is written as MCC's own, in `mcc_maps`. |
+| **[Hunter Importer](https://github.com/GDAndres98/hunter-importer)** (its own repository) | Reads an MCC install and writes a `maps` folder of Xbox maps. It checks each map against the disc's: a map that matches goes to `maps`; a map that cannot match is written as MCC's own, in `mcc_maps`. |
 | **The import's code** (this fork's `mcc-extractor` branch) | The conversion itself, OpenCE's own code run as `halo --import-mcc`. Hunter Importer builds it from this branch; it is never a pull request. |
 | **HunterCE** (this branch, `mcc-testing`) | OpenCE with the few changes it needs to play those maps, plus fixes found on the way. |
 | **The fork's branches** | One change each, made from OpenCE's `main` and offered to OpenCE as its own small pull request. `mcc-testing` merges them all; `main` stays equal to OpenCE's. |
